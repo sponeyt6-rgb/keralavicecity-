@@ -302,7 +302,7 @@ for(let n=0;n<26;n++){const type=n%2?'bike':'car';let px,pz,rot,tries=0,ok=false
   if(ok)addCar(type,cols[(n*3)%7],px,pz,rot).parked=true}
 const owners=[0,1,2].map(i=>{const p=person(shirts[(i+2)%7],lowers[i]);p.g.visible=false;p.t=0;return p});
 let ownerN=0,bubble=null,talkT=0;
-const OWNER=[['അയ്യോ എന്റെ വണ്ടി! നിനക്ക് കണ്ണ് കാണില്ലേ?','My vehicle! Can\'t you see?'],['ഇന്നലെ എടുത്ത പുതിയ വണ്ടിയാ മോനേ!','It\'s brand new, I got it yesterday!'],['എവിടെ നോക്കിയാ ഓടിക്കുന്നേ?','Where are you looking while driving?'],['ലൈസൻസ് ഉണ്ടോടാ നിനക്ക്?','Do you even have a licence?'],['ലോൺ പോലും അടച്ചു തീർന്നിട്ടില്ല!','I haven\'t even paid off the loan!'],['ഇതിന്റെ കാശ് ആര് തരും? നിന്റെ മാമനോ?','Who\'ll pay for this? Your uncle?']];
+const OWNER=[['അയ്യോ എന്റെ വണ്ടി! നിനക്ക് കണ്ണ് കാണില്ലേ?','My vehicle! Can\'t you see?'],['ഇന്നലെ എടുത്ത പുതിയ വണ്ടിയാ മോനേ!','It\'s brand new, I got it yesterday!'],['എവിടെ നോക്കിയാ ഓടിക്കുന്നേ?','Where are you looking while driving?'],['ലൈസൻസ് ഉണ്ടോടാ നിനക്ക്?','Do you even have a licence?'],['ലോൺ പോലും അടച്ചു തീർന്നിട്ടില്ല!','I haven\'t even paid off the loan!'],[അരേ കേട്ടിക്കാന][ നിന്റ അച്ഛന് വായു ഗുള്ളിക്ക വാങ്ങാന്ന][ഇതിന്റെ കാശ് ആര് തരും? നിന്റെ മാമനോ?','Who\'ll pay for this? Your uncle?']];
 const WALKER=[['അമ്മേ! ഇപ്പൊ കൊന്നേനെ!','Amme! You nearly killed me!'],['ഒന്ന് നോക്കി ഓടിക്കെടാ!','Watch where you\'re driving!'],['പതുക്കെ പോ ചേട്ടാ, ഇത് റേസ് അല്ല!','Slow down, this isn\'t a race!']];
 const THEFT=[['എടാ! അത് എന്റെ വണ്ടിയാ!','Hey! That\'s my vehicle!'],['കള്ളൻ! കള്ളൻ! പിടിക്കണേ!','Thief! Catch him!']];
 function shout(list,who){const [ml,en]=list[Math.random()*list.length|0];bubble=who;talkT=4;
